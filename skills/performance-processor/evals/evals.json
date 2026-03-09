@@ -1,0 +1,13 @@
+{
+  "skill_name": "performance-data-processor",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Here is the performance data for February: E:\\agent\\测试组-2月绩效复盘.xlsx. Please process this file to generate the clean Task and Bug data for the Frontend Group report.",
+      "expected_output": "A cleaned Excel file named processed_performance_data.xlsx containing strict sheets '任务明细' and 'BUG明细' with specific columns and numeric types.",
+      "files": [
+        "e:\\agent\\测试组-2月绩效复盘.xlsx"
+      ]
+    }
+  ]
+}
